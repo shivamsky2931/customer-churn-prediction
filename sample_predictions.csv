@@ -1,0 +1,13 @@
+customer_id,tenure_months,support_tickets,monthly_spend_inr,last_login_days,plan_type,churned,churn_probability,predicted_churn,risk_tier
+C001,2,4,499,21,Basic,1,0.96,1,High Risk
+C002,18,1,1299,2,Pro,0,0.0411,0,Low Risk
+C003,6,3,799,14,Basic,1,0.7067,1,High Risk
+C004,30,0,1499,1,Pro,0,0.0045,0,Low Risk
+C005,11,2,999,5,Standard,0,0.159,0,Low Risk
+C006,1,5,499,30,Basic,1,0.9955,1,High Risk
+C007,24,1,999,3,Standard,0,0.0432,0,Low Risk
+C008,8,4,799,17,Basic,1,0.8173,1,High Risk
+C009,15,2,1299,4,Pro,0,0.1011,0,Low Risk
+C010,4,3,499,12,Basic,1,0.8177,1,High Risk
+C011,20,0,999,2,Standard,0,0.0203,0,Low Risk
+C012,7,2,799,9,Standard,0,0.3339,0,Low Risk
